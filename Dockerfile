@@ -4,6 +4,7 @@ COPY package.json .
 COPY server.js .                           
 RUN npm install    
 
+## RUN Stage
 FROM node:20.19.5-alpine3.22
 WORKDIR /opt/server
 RUN addgroup -S roboshop && \ 
